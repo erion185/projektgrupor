@@ -1,0 +1,229 @@
+*{
+     margin: 0;
+     padding: 0;
+}
+
+ #pjesakryesoreslider {
+    background-image:  linear-gradient(rgba(53,51,51,0.5), rgba(53,51,51,0.5)),url("./carousel-bg-1 (1).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+   
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 100vh;
+    padding: 0 80px;
+
+
+    position: relative;
+    overflow: hidden;
+}
+/* .bg{
+        position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: opacity 0.6s ease-in-out;
+    z-index: -1;
+    opacity: 1;
+
+} */
+
+.sub-title{
+    color: white;
+    font: bolder;
+    margin-left: 210px;
+   
+}
+#shkronja{
+    color: white;
+    font: bolder;
+    margin-left: 210px;
+    margin-bottom: 50px
+}
+#btnLearn{
+    height: 50px;
+    width: 200px;
+    color:white;
+    background-color: red;
+    margin-top: 40px;
+    margin-left: 210px;
+}
+ #fotomerci{
+   
+   margin-right: 200px;
+} 
+
+.slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 0;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* shigjetat */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.arrow.left { left: 30px; }
+.arrow.right { right: 30px; }
+
+
+header{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-content: stretch;
+
+    /* border: 2px solid red; */
+    
+    width: 100%;
+   
+}
+
+.fa-solid{
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#car{
+    font-size: large;
+    margin-left: 15px ;
+    font-weight: bold;
+}
+
+#nav{
+    margin-top: 40px;
+    margin-right: 60px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+    
+
+
+nav a{
+    text-decoration: none;
+    padding: 20px;
+    color: black;
+    
+}
+
+a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+#logo{
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+ #navbar1{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: space-between;
+	align-items: flex-start;
+	align-content: stretch;
+    /* border: 2px solid black; */
+    background-color: #e6e7ec;
+    width: 100%;
+    height: 50px;
+  
+}
+
+
+#pjesamajtasnav1{
+
+    font-size: 18px;
+    margin-top:-20px
+}
+
+
+#pjesamajtasnav2{
+
+    margin-top: -20px;
+    font-size: 18px;
+} 
+
+#ourservice{
+     font-family: 16px "Barlow", sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    color: red;
+}
+#h1kryesor{
+    font-family: 40px "Barlow", sans-serif;
+    text-align: center;
+    margin-top: 40px;
+    color: rgb(41, 41, 121);
+}
+
+
+                
+.col-4.div1{
+    padding-left: 250px;
+}
+
+#btn1{
+    background-color: #e6e7ec;
+    width: 300px;
+    height: 80px;
+}
+span{
+    padding-left: 10px;
+}
+
+.div3{
+     font-family:  "Barlow", sans-serif;
+     font-size: 1.75rem;
+     color: #0B2154;
+     font-weight: bold;
+     margin-left: -100px;
+    
+
+}
+#paragraf{
+    font-weight: 10;
+    font-size: 19px;
+
+}
+#h5{
+    margin-top: -35px;
+    padding-top: -35px;
+}
+
+#btnmore{
+    font-size: 15px;
+    height: 50px;
+    width: 200px;
+    color:white;
+    background-color: red;
+    margin-top: 40px;
+    margin-left: 50px;
+}
